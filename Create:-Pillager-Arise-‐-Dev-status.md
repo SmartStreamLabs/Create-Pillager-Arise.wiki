@@ -1,6 +1,6 @@
 # Update status:
-># 1.20.1 | Forge - available: -112.22.bt-
-># 1.19.2 | Forge - available: -112.22.bt-
+># 1.20.1 | Forge - SOON: -112.22.bt-
+># 1.19.2 | Forge - SOON: -112.22.bt-
 
 
 
