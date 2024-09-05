@@ -1,10 +1,12 @@
 # Update status:
-># 1.20.1 | Forge - SOON: -113.23.bt- ( Bug fixes )
-># 1.19.2 | Forge - SOON: -113.23.bt- ( Bug fixes )
+N-O-T
 
 
 
 # Currently online:
+
+># 1.20.1 | Forge - available: -113.23.bt- ( Bug fixes )
+># 1.19.2 | Forge - available: -113.23.bt- ( Bug fixes )
 ># 1.20.1 | Forge - available: -112.22.bt-
 ># 1.19.2 | Forge - available: -112.22.bt-
 ># 1.20.1 | Forge - available: -111.21.bt-
